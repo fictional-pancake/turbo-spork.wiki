@@ -1,6 +1,8 @@
 ## What are units?
+Probably just circles or something
 
 ## What determines special attributes?
+Either complete randomness or picking from a set group of "balanced" nodes.
 
 ## How does a game start?
 Players join, each node is randomly generated with attributes and owner
