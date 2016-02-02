@@ -20,7 +20,7 @@ A game has started, load battlefield from data (base64 json?)
 
 `gamestart:{battlefield data}`
 
-Example: `eyJub2RlcyI6W3sib3duZXIiOi0xLCJzdGF0cyI6e319XSwicGxheWVycyI6WyJ2cHpvbSIsImZvcnRuaW5qYSIsInBvcG9zb3IiXX0=`?
+Example: `gamestart:eyJub2RlcyI6W3sib3duZXIiOi0xLCJzdGF0cyI6e319XSwicGxheWVycyI6WyJ2cHpvbSIsImZvcnRuaW5qYSIsInBvcG9zb3IiXX0=`?
 ## During game
 ### attack (C->S)
 Request to send troops to attack a node
