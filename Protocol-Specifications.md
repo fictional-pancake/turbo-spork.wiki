@@ -1,0 +1,48 @@
+## Initial Handshake
+### auth (C->S)
+Some sort of authentication data.  We'll figure that out later.
+
+Example: ???
+### join (C->S)
+Join a specific game
+
+`join:{name}`
+
+Example: `join:pissedoffpatriots`
+### matchme (C->S)
+Enter matchmaking, wait for enemies
+
+`matchme`
+
+Example: `matchme`
+### gamestart (C<-S)
+A game has started, load battlefield from data (base64 json?)
+
+`gamestart:{battlefield data}`
+
+Example: `eyJub2RlcyI6W3sib3duZXIiOi0xLCJzdGF0cyI6e319XSwicGxheWVycyI6WyJ2cHpvbSIsImZvcnRuaW5qYSIsInBvcG9zb3IiXX0=`?
+## During game
+### attack (C->S)
+Request to send troops to attack a node
+
+`attack:{source},{destination}`
+
+Example: `attack:0,1`
+### attack (C<-S)
+A player is attacking a node
+
+`attack:{source},{destination}`
+
+Example: `attack:0,1`
+### death (C<-S)
+A unit has died, contains info about node and team
+
+`death:{node},{player}`
+
+Example: `death:1,0`
+### win (C<-S)
+A player has won the game
+
+`win:{winner}`
+
+Example: `win:0`
