@@ -46,3 +46,11 @@ A player has won the game
 `win:{winner}`
 
 Example: `win:0`
+
+## Misc.
+### error (C<-S)
+An error occured while parsing your message.  This may be followed by a kick.
+
+`error:{message}`
+
+Example: `error:Now is not the time to use that!`
