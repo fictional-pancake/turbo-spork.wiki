@@ -9,6 +9,18 @@ Join a specific game
 `join:{name}`
 
 Example: `join:pissedoffpatriots`
+### join (C<-S)
+A player has joined your room (this includes you)
+
+`join:{name}`
+
+Example: `join:Grumm`
+### leave (C<-S)
+A player has left the room
+
+`leave:{name}`
+
+Example: `leave:Notch`
 ### matchme (C->S)
 Enter matchmaking, wait for enemies
 
