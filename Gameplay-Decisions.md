@@ -12,3 +12,5 @@ Depends on source node
 
 ## How does combat work?
 Every tick, some from each team dies.  When one is defeated, combat is over and the prevailing team obtains the planet
+
+## How many nodes are generated at the start?
