@@ -40,18 +40,24 @@ Request to send troops to attack a node
 `attack:{source},{destination}`
 
 Example: `attack:0,1`
-### attack (C<-S)
-A player is attacking a node
+### send (C<-S)
+A player has sent units to a node
 
-`attack:{source},{destination}`
+`send:{unit group data}`
 
-Example: `attack:0,1`
+Example: `send:{"source":0,"dest":1,"sent":1457447897674,"time":2000}`
 ### death (C<-S)
 A unit has died, contains info about node and team
 
 `death:{node},{player}`
 
 Example: `death:1,0`
+### update (C<-S)
+A node property has changed
+
+`update:{node},{key},{value}`
+
+Example: `update:0,owner,0`
 ### win (C<-S)
 A player has won the game
 
